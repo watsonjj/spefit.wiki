@@ -1,3 +1,5 @@
+# ![](https://www.cta-observatory.org/wp-content/themes/ctao/assets/img/logo.png)
+
 This package is created with the 
 [Cherenkov Telescope Array (CTA)](https://www.cta-observatory.org/) in mind. 
 The upcoming ground-based gamma-ray detection observatory will feature ~100 
